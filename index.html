@@ -1,23 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!--
-    SEO: Keep the title and description accurate, location-specific,
-    and consistent with the information displayed on the page.
-  -->
+  <!-- Keep search metadata accurate and consistent with the school's public information. -->
   <title>Elton Junior School | Empowering Young Minds | Dema, Seke</title>
   <meta
     name="description"
-    content="Discover Elton Junior School in Dema, Chitate Village, Seke. Enquiries are open for the 2027 intake from ECD A to Grade 6. School transport is available."
+    content="Discover Elton Junior School in Dema, Seke. Explore learning from ECD A to Grade 6, school information, parent resources and 2027 enrolment enquiries."
   >
   <meta name="theme-color" content="#102a43">
 
-  <!-- Load Google Fonts efficiently. The domains must be fonts.googleapis.com
-       and fonts.gstatic.com, not googleapis.com and gstatic.com alone. -->
+  <!-- Load the fonts used by the site's visual design. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -25,18 +20,14 @@
     rel="stylesheet"
   >
 
-  <!-- Main stylesheet: keep all visual styling in styles.css. -->
   <link rel="stylesheet" href="styles.css">
-
-  <!-- defer ensures the HTML is parsed before script.js runs. -->
   <script src="script.js" defer></script>
 </head>
 
 <body>
-  <!-- Skip link improves keyboard and screen-reader navigation. -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Announcement bar: keep important admissions information visible. -->
+  <!-- Keep the school's location and current intake details in one concise bar. -->
   <div class="top-bar">
     <div class="container">
       <span>📍 Dema, Chitate Village, Seke</span>
@@ -44,23 +35,17 @@
     </div>
   </div>
 
-  <!-- Site header and primary navigation. -->
   <header class="site-header">
     <div class="container navbar">
       <a class="brand" href="#home" aria-label="Elton Junior School home">
-        <img
-          src="images/logo.png"
-          alt=""
-          width="64"
-          height="64"
-        >
+        <img src="images/logo.png" alt="" width="64" height="64">
         <div class="brand-text">
           <span class="brand-name">ELTON JUNIOR SCHOOL</span>
           <span class="brand-motto">Empowering Young Minds</span>
         </div>
       </a>
 
-      <!-- JavaScript updates aria-expanded to communicate menu state. -->
+      <!-- script.js controls the mobile menu and updates its accessible state. -->
       <button
         class="mobile-toggle"
         id="mobileToggle"
@@ -75,43 +60,37 @@
       <nav aria-label="Main navigation">
         <ul class="nav-links" id="navLinks">
           <li><a href="#about">About Us</a></li>
-          <li><a href="#academics">ECD – Grade 6</a></li>
-          <li><a href="#fees">Fees &amp; Uniforms</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#fees">Downloads</a></li>
           <li><a href="#campus-life">School Life</a></li>
-          <li>
-            <a href="#enquire" class="btn btn-primary">2027 Enrolment</a>
-          </li>
+          <li><a href="#enquire" class="btn btn-primary">2027 Enrolment</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- HERO: Communicate the school's offering and primary call to action. -->
+    <!-- HERO: State the school's value clearly and give visitors a next step. -->
     <section class="hero" id="home" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-content">
           <span class="badge">2027 Enrolment Enquiries Open</span>
 
           <h1 id="hero-title">
-            Nurturing Confident Learners &amp;
-            <span>Empowering Young Minds</span>
+            A Strong Foundation for
+            <span>Bright Futures</span>
           </h1>
 
           <p>
-            Located in <strong>Dema, Chitate Village, Seke</strong>,
-            Elton Junior School offers education from
-            <strong>ECD A to Grade 6</strong>, with school transport
-            available for families who need it.
+            Elton Junior School offers learning from
+            <strong>ECD A to Grade 6</strong> in an environment that
+            encourages confidence, discipline, respect and personal growth.
+            School transport is available; contact the school for details.
           </p>
 
           <div class="hero-actions">
-            <a href="#enquire" class="btn btn-primary">
-              Enquire About 2027
-            </a>
-            <a href="#fees" class="btn btn-outline">
-              View Fees &amp; Uniforms
-            </a>
+            <a href="#enquire" class="btn btn-primary">Enquire About 2027</a>
+            <a href="#fees" class="btn btn-outline">School Documents</a>
           </div>
         </div>
 
@@ -130,35 +109,27 @@
       </div>
     </section>
 
-    <!-- KEY HIGHLIGHTS: Short facts for visitors scanning the page. -->
+    <!-- Short highlights help visitors understand the school's main offerings. -->
     <section class="highlights" aria-label="School highlights">
       <div class="container highlights-grid">
         <article class="highlight-card">
           <h2>ECD A to Grade 6</h2>
-          <p>
-            Learning opportunities from early childhood through Grade 6.
-          </p>
+          <p>Learning opportunities from early childhood through Grade 6.</p>
         </article>
 
         <article class="highlight-card navy">
           <h2>School Transport</h2>
-          <p>
-            Transport is advertised at US$30. Confirm routes, availability
-            and the applicable payment period with the school.
-          </p>
+          <p>Ask the school about routes, availability and arrangements.</p>
         </article>
 
         <article class="highlight-card">
-          <h2>Instalment Payments</h2>
-          <p>
-            The school advertises instalment payment options for fees
-            and uniform purchases.
-          </p>
+          <h2>Parent Resources</h2>
+          <p>Access school documents and important information for families.</p>
         </article>
       </div>
     </section>
 
-    <!-- ABOUT: Explain the school's approach without repeating the hero. -->
+    <!-- ABOUT: Describe the school's approach without repeating the location. -->
     <section id="about" aria-labelledby="about-title">
       <div class="container about-grid">
         <div class="about-img">
@@ -173,16 +144,12 @@
 
         <div class="about-content">
           <span class="badge">Who We Are</span>
-
-          <h2 id="about-title">
-            Building Tomorrow's Leaders in Dema, Seke
-          </h2>
+          <h2 id="about-title">Building Tomorrow's Leaders</h2>
 
           <p>
-            Elton Junior School is dedicated to providing primary education
-            for families in Dema, Chitate Village, Seke. Guided by our motto,
-            <strong>“Empowering Young Minds,”</strong> the school emphasises
-            classroom learning, discipline, respect and personal development.
+            Guided by our motto, <strong>“Empowering Young Minds,”</strong>
+            Elton Junior School emphasises classroom learning, discipline,
+            respect and personal development.
           </p>
 
           <p>
@@ -194,7 +161,7 @@
             <li>ECD A and ECD B</li>
             <li>Grades 1 to 6</li>
             <li>School transport available</li>
-            <li>Advertised instalment payment options</li>
+            <li>Parent information and document downloads</li>
             <li>Visual learning activities</li>
             <li>A caring learning environment</li>
           </ul>
@@ -203,14 +170,10 @@
     </section>
 
     <!-- ACADEMICS: Each card represents a stage in the learning journey. -->
-    <section
-      id="academics"
-      class="academics"
-      aria-labelledby="academics-title"
-    >
+    <section id="academics" class="academics" aria-labelledby="academics-title">
       <div class="container">
         <div class="section-header">
-          <h2 id="academics-title">Academic Levels: ECD A to Grade 6</h2>
+          <h2 id="academics-title">Our Academic Programmes</h2>
           <p>
             A learning journey focused on foundational skills,
             knowledge and personal development.
@@ -248,131 +211,80 @@
       </div>
     </section>
 
-    <!-- FEES: Confirm all amounts with the school before publishing changes. -->
-    <section
-      id="fees"
-      class="fees-section"
-      aria-labelledby="fees-title"
-    >
+    <!--
+      DOCUMENT CENTRE:
+      Fees and uniform prices are intentionally not displayed in page text.
+      Add the school's approved PDFs to the documents/ folder and keep these
+      filenames in sync with the files actually uploaded to the website.
+    -->
+    <section id="fees" class="fees-section" aria-labelledby="downloads-title">
       <div class="container">
         <div class="section-header">
-          <h2 id="fees-title">2027 Fees Structure &amp; Uniforms</h2>
+          <h2 id="downloads-title">School Documents &amp; Downloads</h2>
           <p>
-            Advertised fees and uniform prices. Contact the school to
-            confirm the complete payment terms and any changes.
+            Find useful information for parents and guardians.
+            Download a document to read or save for later.
           </p>
         </div>
 
-        <div class="fees-grid">
-          <article class="fee-card">
-            <div class="fee-card-header">
-              <h3>Fees Per Term</h3>
-              <span class="pill">Instalments Advertised</span>
-            </div>
-
-            <ul class="fee-list">
-              <li>
-                <div>
-                  <strong>Registration Fee</strong>
-                  <small>Once-off payment</small>
-                </div>
-                <span class="price">US$10</span>
-              </li>
-              <li>
-                <div>
-                  <strong>ECD A &amp; B Tuition</strong>
-                  <small>Per term</small>
-                </div>
-                <span class="price">US$120</span>
-              </li>
-              <li>
-                <div>
-                  <strong>Grade 1 to 6 Tuition</strong>
-                  <small>Per term</small>
-                </div>
-                <span class="price">US$100</span>
-              </li>
-              <li class="transport-row">
-                <div>
-                  <strong>School Transport</strong>
-                  <small>Optional; confirm applicable period and route</small>
-                </div>
-                <span class="price">US$30</span>
-              </li>
-            </ul>
-
-            <p class="sub-note">
-              Registration is listed separately from tuition.
-              Confirm the total payable with the school.
-            </p>
+        <div class="documents-grid">
+          <article class="document-card">
+            <div class="document-icon" aria-hidden="true">📄</div>
+            <h3>2027 Fees Structure</h3>
+            <p>Review the school's current fees and payment information.</p>
+            <a
+              class="btn btn-primary"
+              href="documents/2027-fees-structure.pdf"
+              download
+            >Download Fees Structure (PDF)</a>
           </article>
 
-          <!-- Uniform item prices are kept as individual elements for easy edits. -->
-          <article class="fee-card">
-            <div class="fee-card-header">
-              <h3>Full Uniform Set (Boys)</h3>
-              <span class="price-tag">US$120</span>
-            </div>
-
-            <p class="sub-note">
-              Advertised full-set price. Individual item prices are listed
-              below; confirm the contents of the complete set.
-            </p>
-
-            <ul class="uniform-items">
-              <li>Trousers <strong>US$10</strong></li>
-              <li>Short-sleeve shirt <strong>US$6</strong></li>
-              <li>Long-sleeve shirt <strong>US$8</strong></li>
-              <li>Tie <strong>US$5</strong></li>
-              <li>Blazer <strong>US$20</strong></li>
-              <li>Tracksuit <strong>US$20</strong></li>
-              <li>Golf T-shirt <strong>US$6</strong></li>
-              <li>Sports shorts <strong>US$6</strong></li>
-              <li>T-shirt <strong>US$5</strong></li>
-              <li>Sun hat <strong>US$6</strong></li>
-              <li>Woollen hat <strong>US$5</strong></li>
-              <li>Scarf <strong>US$3</strong></li>
-              <li>Jersey <strong>US$15</strong></li>
-            </ul>
+          <article class="document-card">
+            <div class="document-icon" aria-hidden="true">🗓️</div>
+            <h3>2027 School Calendar</h3>
+            <p>Refer to important dates, school terms and scheduled events.</p>
+            <a
+              class="btn btn-outline"
+              href="documents/2027-school-calendar.pdf"
+              download
+            >Download School Calendar (PDF)</a>
           </article>
 
-          <article class="fee-card">
-            <div class="fee-card-header">
-              <h3>Full Uniform Set (Girls)</h3>
-              <span class="price-tag">US$130</span>
-            </div>
+          <article class="document-card">
+            <div class="document-icon" aria-hidden="true">🎒</div>
+            <h3>School Uniform Guide</h3>
+            <p>Check the approved uniform requirements for learners.</p>
+            <a
+              class="btn btn-outline"
+              href="documents/school-uniform-guide.pdf"
+              download
+            >Download Uniform Guide (PDF)</a>
+          </article>
 
-            <p class="sub-note">
-              Advertised full-set price. Confirm the contents of the
-              complete set with the school.
-            </p>
-
-            <ul class="uniform-items">
-              <li>Pinafore <strong>US$10</strong></li>
-              <li>Short-sleeve shirt <strong>US$5</strong></li>
-              <li>Long-sleeve shirt <strong>US$6</strong></li>
-              <li>Tie <strong>US$5</strong></li>
-              <li>Slack <strong>US$10</strong></li>
-              <li>Blazer <strong>US$20</strong></li>
-              <li>Tracksuit <strong>US$20</strong></li>
-              <li>Golf T-shirt <strong>US$6</strong></li>
-              <li>Sports shorts <strong>US$6</strong></li>
-              <li>T-shirt <strong>US$5</strong></li>
-              <li>Sun hat <strong>US$6</strong></li>
-              <li>Woollen hat <strong>US$5</strong></li>
-              <li>Scarf <strong>US$3</strong></li>
-              <li>Jersey <strong>US$15</strong></li>
-            </ul>
+          <article class="document-card">
+            <div class="document-icon" aria-hidden="true">📘</div>
+            <h3>Admissions Information</h3>
+            <p>Read the information parents need when applying for enrolment.</p>
+            <a
+              class="btn btn-outline"
+              href="documents/2027-admissions-guide.pdf"
+              download
+            >Download Admissions Guide (PDF)</a>
           </article>
         </div>
+
+        <p class="sub-note documents-note">
+          If you need help accessing a document or have a question,
+          please contact the school directly.
+        </p>
       </div>
     </section>
 
-    <!-- CAMPUS LIFE: Use genuine, authorised school photos for this gallery. -->
+    <!-- SCHOOL LIFE: Use genuine, authorised school photos in this gallery. -->
     <section id="campus-life" aria-labelledby="campus-title">
       <div class="container">
         <div class="section-header">
-          <h2 id="campus-title">Life at Elton Junior School</h2>
+          <h2 id="campus-title">Life at Our School</h2>
           <p>Moments of learning, school pride and inspiration.</p>
         </div>
 
@@ -387,9 +299,7 @@
             >
             <figcaption>
               <h3>School Pride &amp; Discipline</h3>
-              <p>
-                Learners building a sense of belonging and pride in their school.
-              </p>
+              <p>Learners building a sense of belonging and pride in their school.</p>
             </figcaption>
           </figure>
 
@@ -415,20 +325,16 @@
 
     <!--
       ENQUIRY FORM:
-      This is a WhatsApp enquiry form, not a database-backed admissions system.
-      script.js opens a prefilled WhatsApp message; the parent must send it.
+      This form prepares a WhatsApp message; it does not store or send data
+      to a website server. The parent reviews and sends the message in WhatsApp.
     -->
-    <section
-      id="enquire"
-      class="enquiry-section"
-      aria-labelledby="enquiry-title"
-    >
+    <section id="enquire" class="enquiry-section" aria-labelledby="enquiry-title">
       <div class="container enquiry-grid">
         <div class="enquiry-content">
           <span class="badge">2027 Admissions</span>
-          <h2 id="enquiry-title">Enquire About Enrolment</h2>
+          <h2 id="enquiry-title">Give Your Child a Strong Start</h2>
           <p>
-            Interested in a place from ECD A to Grade 6? Send your enquiry
+            Interested in a place from ECD A to Grade 6? Send an enquiry
             through WhatsApp or contact the school directly.
           </p>
 
@@ -447,10 +353,10 @@
             </div>
 
             <div>
-              <h3>Transport &amp; Payments</h3>
+              <h3>Questions for Parents</h3>
               <p>
-                Ask the school to confirm transport routes, fees,
-                uniform availability and payment arrangements.
+                Contact the school to ask about admissions, transport,
+                school documents, uniforms and payment arrangements.
               </p>
             </div>
           </div>
@@ -491,20 +397,19 @@
               <label for="gradeLevel">Class Applying For (2027) *</label>
               <select id="gradeLevel" name="gradeLevel" required>
                 <option value="">Select a class</option>
-                <option value="ECD A">ECD A — US$120/term</option>
-                <option value="ECD B">ECD B — US$120/term</option>
-                <option value="Grade 1">Grade 1 — US$100/term</option>
-                <option value="Grade 2">Grade 2 — US$100/term</option>
-                <option value="Grade 3">Grade 3 — US$100/term</option>
-                <option value="Grade 4">Grade 4 — US$100/term</option>
-                <option value="Grade 5">Grade 5 — US$100/term</option>
-                <option value="Grade 6">Grade 6 — US$100/term</option>
+                <option value="ECD A">ECD A</option>
+                <option value="ECD B">ECD B</option>
+                <option value="Grade 1">Grade 1</option>
+                <option value="Grade 2">Grade 2</option>
+                <option value="Grade 3">Grade 3</option>
+                <option value="Grade 4">Grade 4</option>
+                <option value="Grade 5">Grade 5</option>
+                <option value="Grade 6">Grade 6</option>
               </select>
             </div>
 
             <fieldset class="form-group">
               <legend>Do you need school transport? *</legend>
-
               <label class="radio-option">
                 <input
                   type="radio"
@@ -514,7 +419,6 @@
                 >
                 Yes, I need school transport
               </label>
-
               <label class="radio-option">
                 <input
                   type="radio"
@@ -526,19 +430,16 @@
             </fieldset>
 
             <div class="form-group">
-              <label for="additionalDetails">
-                Additional Details / Questions
-              </label>
+              <label for="additionalDetails">Additional Details / Questions</label>
               <textarea
                 id="additionalDetails"
                 name="additionalDetails"
                 rows="4"
                 maxlength="1000"
-                placeholder="Ask about transport routes, uniforms, fees or anything else."
+                placeholder="Write any questions you would like to ask."
               ></textarea>
             </div>
 
-            <!-- Status messages are announced to assistive technologies. -->
             <p
               id="formStatus"
               class="form-status"
@@ -560,12 +461,9 @@
     </section>
   </main>
 
-  <!-- Footer: keep contact details consistent with the enquiry section. -->
   <footer class="site-footer">
     <div class="container">
-      <p>
-        <strong>Elton Junior School</strong> — “Empowering Young Minds”
-      </p>
+      <p><strong>Elton Junior School</strong> — “Empowering Young Minds”</p>
       <p>Dema, Chitate Village, Seke, Zimbabwe</p>
       <p>
         Tel:
