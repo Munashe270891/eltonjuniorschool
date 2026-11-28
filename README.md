@@ -29,24 +29,11 @@ This repository serves as a functional frontend and backend prototype created to
 
 ---
 
-## 📁 Project Structure
-
-```text
-elton-junior-school/
-├── index.html          # Main responsive landing page & enquiry UI
-├── submit-enquiry.php  # Backend PHP handler for parent enquiries
-├── README.md           # Project documentation
-└── images/
-    ├── logo.png        # Official Elton Junior School crest
-    ├── hero-class.jpg  # Learners classroom group photo
-    └── career-day.jpg  # Career inspiration day showcase
-```
-
-## 🔮 Future Enhancements (Production Roadmap)
-- Replace initial Facebook gallery images with a dedicated on-campus high-resolution photoshoot.
+## 🔮 Future Enhancements
+- Replacing initial Facebook gallery images with a dedicated on-campus high-resolution photoshoot.
 - Connect `submit-enquiry.php` to an admin email address and/or MySQL database for tracking parent leads.
 - Add downloadable PDF term calendars, fee schedules, and uniform requirement lists.
-- Integrate WhatsApp click-to-chat functionality for instant parent communication.
+- Integrating WhatsApp click-to-chat functionality for instant parent communication.
 
 ---
 
