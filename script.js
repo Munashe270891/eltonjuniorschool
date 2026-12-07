@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const enquiryForm = document.getElementById("enquiryForm");
   const formStatus = document.getElementById("formStatus");
 
-  const schoolWhatsAppNumber = "263778307739";
+  const schoolWhatsAppNumber = "263786382229";
 
   if (enquiryForm && formStatus) {
     enquiryForm.addEventListener("submit", (event) => {
