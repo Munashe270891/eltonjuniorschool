@@ -64,105 +64,23 @@ select:focus-visible, textarea:focus-visible {
   position: sticky;
   top: 0;
   z-index: 1000;
-  /* Shared graduation photo background continuing into the hero below */
   background-color: #FFF5F5;
   background-image:
     linear-gradient(
       90deg,
-      rgba(255, 255, 255, 0.82) 0%,
-      rgba(255, 245, 245, 0.74) 55%,
-      rgba(241, 245, 249, 0.78) 100%
+      rgba(255, 255, 255, 0.62) 0%,
+      rgba(255, 245, 245, 0.52) 55%,
+      rgba(241, 245, 249, 0.58) 100%
     ),
     url("images/graduation.jpg");
-  background-size: cover;
-  background-position: center 12%;
+  background-size: min(460px, 42vw) auto;
+  background-position: 28% 15%;
   background-repeat: no-repeat;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid rgba(226, 232, 240, 0.85);
   box-shadow: var(--shadow-sm);
 }
-
-.navbar {
-  position: relative;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  min-height: 76px;
-  gap: 20px;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
-}
-
-.brand img {
-  width: 52px;
-  height: 52px;
-  flex: 0 0 auto;
-  object-fit: contain;
-}
-
-.brand-text {
-  min-width: 0;
-}
-
-.brand-name, .brand-text h1 {
-  display: block;
-  color: var(--primary-red);
-  font-size: 1.05rem;
-  font-weight: 800;
-  letter-spacing: .3px;
-  line-height: 1.3;
-}
-
-.brand-motto, .brand-text p {
-  display: block;
-  color: var(--navy);
-  font-size: .75rem;
-  font-weight: 600;
-}
-
-.navbar nav {
-  min-width: 0;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  list-style: none;
-}
-
-.nav-links a {
-  display: inline-block;
-  color: var(--navy);
-  font-size: .9rem;
-  font-weight: 600;
-  transition: color .2s ease;
-}
-
-.nav-links a:hover, .nav-links a:focus-visible {
-  color: var(--primary-red);
-}
-
-.mobile-toggle {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  flex: 0 0 auto;
-  background: rgba(255, 255, 255, 0.85);
-  color: var(--navy);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  font-size: 1.6rem;
-}
-
 /* 5. Buttons and labels */
 .btn {
   display: inline-flex; justify-content: center; align-items: center; gap: 8px;
@@ -185,26 +103,28 @@ select:focus-visible, textarea:focus-visible {
 .hero {
   position: relative;
   padding: 60px 0 76px;
-  /* Continues graduation.jpg from the header down through the hero section */
-  background-color: #FFF5F5;
-  background-image: url("images/graduation.jpg");
-  background-size: cover;
-  background-position: center 22%;
-  background-repeat: no-repeat;
+  background: linear-gradient(135deg, #FFF5F5 0%, #F1F5F9 100%);
   border-bottom: 1px solid var(--border);
   overflow: hidden;
 }
 
-/* Soft glass-like light tint over the hero photo so the right card & glass panel blend */
+/* Smaller, class-photo-scaled background image with a light tint so it stays clearly visible */
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    135deg,
-    rgba(255, 245, 245, 0.68) 0%,
-    rgba(241, 245, 249, 0.76) 100%
-  );
+  background-color: transparent;
+  background-image:
+    linear-gradient(
+      135deg,
+      rgba(255, 245, 245, 0.35) 0%,
+      rgba(241, 245, 249, 0.45) 100%
+    ),
+    url("images/graduation.jpg");
+  background-size: min(480px, 44vw) auto;
+  background-position: 24% 18%;
+  background-repeat: no-repeat;
+  pointer-events: none;
   z-index: 0;
 }
 
@@ -217,16 +137,16 @@ select:focus-visible, textarea:focus-visible {
   align-items: center;
 }
 
-/* Frosted glass pane directly behind the hero heading, copy, and buttons */
+/* More transparent glass container so the photo behind it reads clearly */
 .hero-content {
   min-width: 0;
-  padding: 32px;
-  background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.9);
+  padding: 28px 32px;
+  background: rgba(255, 255, 255, 0.42);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
   border-radius: 16px;
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
 }
 
 .hero h1 {
@@ -234,6 +154,7 @@ select:focus-visible, textarea:focus-visible {
   font-size: clamp(2rem, 3.2vw, 2.65rem);
   font-weight: 800;
   overflow-wrap: anywhere;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.75);
 }
 
 .hero h1 span {
@@ -245,6 +166,8 @@ select:focus-visible, textarea:focus-visible {
   margin-bottom: 26px;
   color: var(--text-dark);
   font-size: 1.02rem;
+  font-weight: 500;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.8);
 }
 
 .hero-actions {
@@ -276,7 +199,6 @@ select:focus-visible, textarea:focus-visible {
   font-weight: 500;
   text-align: center;
 }
-
 /* 7. Highlight cards */
 .highlights { position: relative; z-index: 2; margin-top: -36px; }
 .highlights-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
@@ -414,7 +336,15 @@ fieldset.form-group { min-width: 0; padding: 0; border: 0; }
   .nav-links a { display: block; width: 100%; padding: 12px 8px; font-size: .95rem; }
   .nav-links .btn { margin-top: 8px; padding: 12px; }
   .hero { padding: 44px 0 60px; }
+  .hero::before {
+    background-size: min(320px, 75vw) auto;
+    background-position: center 14%;
+  }
   .hero-grid, .about-grid, .enquiry-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .hero-content {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.48);
+  }
   .hero h1 { font-size: clamp(1.85rem, 7vw, 2.4rem); }
   .hero-image-card img { height: clamp(220px, 65vw, 350px); }
   .highlights { margin-top: -26px; }
@@ -430,7 +360,6 @@ fieldset.form-group { min-width: 0; padding: 0; border: 0; }
   .checklist { grid-template-columns: minmax(0, 1fr); }
   .uniform-items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .enquiry-form-card, .enquiry-card { padding: 24px 20px; }
-  .hero-content { padding: 22px; }
 }
 
 /* 18. Small phones */
