@@ -99,16 +99,101 @@ select:focus-visible, textarea:focus-visible {
 }
 
 /* 6. Hero */
-.hero { padding: 60px 0 76px; background: linear-gradient(135deg, #FFF5F5 0%, #F1F5F9 100%); border-bottom: 1px solid var(--border); }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 44px; align-items: center; }
-.hero-content { min-width: 0; }
-.hero h1 { margin-bottom: 16px; font-size: clamp(2rem, 3.2vw, 2.65rem); font-weight: 800; overflow-wrap: anywhere; }
-.hero h1 span { color: var(--primary-red); }
-.hero p { max-width: 540px; margin-bottom: 26px; color: var(--text-muted); font-size: 1.02rem; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-.hero-image-card { min-width: 0; padding: 12px; background: var(--white); border-radius: 16px; box-shadow: var(--shadow-md); }
-.hero-image-card img { width: 100%; height: 350px; object-fit: cover; object-position: center 45%; border-radius: 10px; }
-.hero-caption { margin-top: 10px; color: var(--text-muted); font-size: .84rem; font-weight: 500; text-align: center; }
+.hero {
+  position: relative;
+  padding: 60px 0 76px;
+  /* Place graduation.jpg behind the hero section, framed to keep the face & cap visible */
+  background-color: #FFF5F5;
+  background-image: url("images/graduation.jpg");
+  background-size: cover;
+  background-position: center 20%;
+  background-repeat: no-repeat;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+/* Soft translucent tint over the whole photo so the right-side card also blends cleanly */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 245, 245, 0.72) 0%,
+    rgba(241, 245, 249, 0.78) 100%
+  );
+  z-index: 0;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 44px;
+  align-items: center;
+}
+
+/* Frosted glass pane directly behind the hero text */
+.hero-content {
+  min-width: 0;
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.68);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+.hero h1 {
+  margin-bottom: 16px;
+  font-size: clamp(2rem, 3.2vw, 2.65rem);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.hero h1 span {
+  color: var(--primary-red);
+}
+
+/* Darkened slightly from --text-muted for crisp contrast over the frosted glass */
+.hero p {
+  max-width: 540px;
+  margin-bottom: 26px;
+  color: var(--text-dark);
+  font-size: 1.02rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hero-image-card {
+  min-width: 0;
+  padding: 12px;
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+}
+
+.hero-image-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center 45%;
+  border-radius: 10px;
+}
+
+.hero-caption {
+  margin-top: 10px;
+  color: var(--text-muted);
+  font-size: .84rem;
+  font-weight: 500;
+  text-align: center;
+}
 
 /* 7. Highlight cards */
 .highlights { position: relative; z-index: 2; margin-top: -36px; }
@@ -263,6 +348,7 @@ fieldset.form-group { min-width: 0; padding: 0; border: 0; }
   .checklist { grid-template-columns: minmax(0, 1fr); }
   .uniform-items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .enquiry-form-card, .enquiry-card { padding: 24px 20px; }
+  .hero-content { padding: 22px; }
 }
 
 /* 18. Small phones */
